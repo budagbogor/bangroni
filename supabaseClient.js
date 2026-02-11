@@ -1,8 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 
-// Replace these with your actual Supabase credentials
-const supabaseUrl = 'YOUR_SUPABASE_URL';
-const supabaseAnonKey = 'YOUR_SUPABASE_ANON_KEY';
+const supabaseUrl = 'https://xncxuamgsnmvuzrbyzks.supabase.co';
+const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhuY3h1YW1nc25tdnV6cmJ5emtzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA3ODg5ODEsImV4cCI6MjA4NjM2NDk4MX0.jDTyaTfeSCGuRV7lb260M4VaTa3US_cV5VU93eTegPc';
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey);
 

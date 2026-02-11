@@ -182,7 +182,7 @@ export default function EtiquetteScreen({ navigation }) {
                     ]}>
                       {EtiquetteCategories[rule.category]}
                     </Text>
- {EtiquetteCategories                  </View>
+                  </View>
                   <Text style={styles.priorityText}>Prioritas #{rule.priority}</Text>
                 </View>
               </View>
